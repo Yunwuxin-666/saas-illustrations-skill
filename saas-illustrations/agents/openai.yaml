@@ -1,0 +1,7 @@
+interface:
+  display_name: "saas-illustrations.skill"
+  short_description: "中文长文转 SaaS 风格解释配图工作流"
+  brand_color: "#1557FF"
+  default_prompt: "Use $saas-illustrations 为这篇中文文章规划并生成 16:9 SaaS 风格解释配图。"
+policy:
+  allow_implicit_invocation: true
